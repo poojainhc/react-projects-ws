@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+.header {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.tabs ul li {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.activeButton {
+  background-color: #fbbf24; /* Tailwind's amber-500 */
+  color: white;
+}
